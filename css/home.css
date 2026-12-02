@@ -246,7 +246,7 @@
    Откат: .collage { position: relative; aspect-ratio: 1 / .78; } .collage__item { position: absolute; } (позиции в % — в комментарии в index.html) */
 .collage {
   display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: 1.35fr 1fr;
-  gap: 28px 12px; min-height: 600px;
+  gap: 28px 12px; min-height: 600px; width: 92%; margin-left: auto;
 }
 .collage__item {
   position: relative; min-width: 0; min-height: 0;
@@ -258,11 +258,11 @@
 .collage__item--hammer   { grid-area: 1 / 1 / 2 / 4;  --d: -1s; }
 .collage__item--torkret  { grid-area: 1 / 4 / 2 / 10; --d: -5s; }
 .collage__item--drill    { grid-area: 1 / 10 / 2 / 13; --d: -3s; }
-/* нижний ряд: ремкомплект · вихревая трубка · уплотнения · гидроцилиндр */
+/* Нижний ряд: вихревая трубка и гидроцилиндр. */
 .collage__item--kit      { grid-area: 2 / 1 / 3 / 4;  --d: -6s; }
-.collage__item--vortex   { grid-area: 2 / 4 / 3 / 7;  --d: -4s; }
+.collage__item--vortex   { grid-area: 2 / 2 / 3 / 7;  --d: -4s; }
 .collage__item--seals    { grid-area: 2 / 7 / 3 / 9;  --d: -2.5s; }
-.collage__item--cylinder { grid-area: 2 / 9 / 3 / 13; --d: -2s; }
+.collage__item--cylinder { grid-area: 2 / 7 / 3 / 13; --d: -2s; }
 .js .collage__item { animation: float 7s ease-in-out infinite; animation-delay: var(--d, 0s); }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .collage__tag {
@@ -463,7 +463,7 @@
   .about-intro { gap: 32px; }
   .products__field { --cut-left: 82px; --cut-right: 48px; padding-top: 120px; }
   .products__grid { gap: 28px; }
-  .collage { min-height: 280px; gap: 12px 4px; }
+  .collage { min-height: 280px; gap: 12px 4px; width: 100%; }
   .ask { flex-wrap: wrap; }
   .prod-big { min-height: 420px; }
   .prod-big__cap { left: 24px; right: 24px; bottom: 24px; flex-wrap: wrap; gap: 12px; }
