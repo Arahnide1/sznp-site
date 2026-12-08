@@ -37,6 +37,7 @@
 
 /* --- Запрос: форма + фото --- */
 .form-card__head { display: grid; gap: 18px; }
+.contacts-grid--form-only { grid-template-columns: minmax(0, 1fr); }
 .c-photo { position: relative; overflow: hidden; border-radius: var(--r-accent); min-height: 420px; background: var(--black); }
 .c-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 38% 50%; }
 

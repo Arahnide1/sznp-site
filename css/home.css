@@ -254,6 +254,9 @@
 }
 /* картинка заполняет ячейку и вписывается без искажений; сама высоту строки не задаёт */
 .collage__item img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+/* Длинные детали направлены вправо; исходные файлы сохранены. */
+.collage__item--hammer img, .collage__item--drill img { transform: rotate(-90deg) scale(.72); }
+.collage__item--vortex img { transform: scaleX(-1); }
 /* верхний ряд: молот · торкрет-установка · перфоратор */
 .collage__item--hammer   { grid-area: 1 / 1 / 2 / 4;  --d: -1s; }
 .collage__item--torkret  { grid-area: 1 / 4 / 2 / 10; --d: -5s; }
@@ -309,7 +312,7 @@
   transition: background-color 300ms var(--ease-out);
 }
 .how-item:hover { background: rgba(255, 255, 255, .16); }
-.how-item img { width: 96px; height: 96px; margin: -8px 0 -4px -8px; }
+.how-item img { width: 96px; height: 96px; margin: 0; justify-self: center; }
 .how-item p { font-size: 16px; line-height: 1.4; font-weight: var(--fw-bold); hyphens: auto; -webkit-hyphens: auto; }
 
 /* --- 5.8 Аналоги --- */
